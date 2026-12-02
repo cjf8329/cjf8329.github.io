@@ -3,7 +3,7 @@
 
 ---
 
-## Demo — Final Working Prototype
+## Demo — Working Prototype
 
 [<img width="493" height="888" alt="image" src="https://github.com/user-attachments/assets/91dfaaf9-4c6d-497e-ad6d-239d5b396766" />](https://youtube.com/shorts/0nvOkCNzvOQ)
 
