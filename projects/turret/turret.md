@@ -36,9 +36,9 @@ This is the working prototype after three major design iterations.
 ## How It Works
 
 ### **Firmware (Embedded C on STM32)**
-- Timer-driven step pulses for consistent rotation
+- Interrupt-driven IR zone capture (EXTI on falling edges with pull-ups) and vector-averaged target angle calculation (atan2f)
 - Zone-based logic maps LEFT / RIGHT → angular step positions  
-- Simple state machine: `IDLE → ROTATE → IDLE`  
+- Open-loop stepper positioning calibrated at 22 steps/degree (1.8° NEMA 17, full-step mode) over a GT2 belt reduction
 - SWD debugging during tuning  
 
 
@@ -142,10 +142,9 @@ A reliable turret that smoothly rotates left/right on IR interrupt. Demonstrates
 ## Results
 
 - **Consistent detection**  
-- **Smooth, precise turret rotation**  
+- **Eliminated radial belt-tension binding using a turntable bearing and CNC-cut 9.75" plywood frame**  
+- **Prevented MCU brownouts under motor load via dedicated 24V-to-logic buck regulation (MP1584) and star grounding**
 - **Stable stepper control**  
-- **Reliable, repeatable positioning**  
-- **Fully working demo**
 
 ---
 
