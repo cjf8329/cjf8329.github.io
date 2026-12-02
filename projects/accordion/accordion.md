@@ -39,7 +39,7 @@ Because 120 buttons are packed tightly on a Stradella bass grid, the magnetic as
 - Built a custom 3D-printed characterization jig with interchangeable magnet holders and precision shims to eliminate leadscrew backlash and travel seams across the 3 mm–10 mm sweep range.
 - Averaged 100–500 ADC samples per step across both North and South magnetic polarities to measure offset, sensitivity slope, and noise floor.
 
-### **Sensor Comparison (3.15 mm Disk Magnet)**
+### **Sensor Comparison (1/8" Disk Magnet)**
 
 | Candidate Sensor | Baseline Offset (counts) | Swing at 3 mm (N / S) | Slope @ 6–9 mm (counts/mm) | Noise Floor $\sigma$ (counts) | Est. Position Resolution |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -47,11 +47,11 @@ Because 120 buttons are packed tightly on a Stradella bass grid, the magnetic as
 | **Sensor A2** | ~2036 | -679 / +593 | 39 / 36 | ~4.6 | ~0.14 mm |
 | **Sensor A3** | ~2030 | -534 / +404 | 30 / 29 | ~4.4 | ~0.27 mm |
 
-<img alt="Characterization Results" src="media/sensor_characterization.png" width="800" />
+<img alt="Characterization Results" src="media/sensor_characterization.png" width="900" />
 
 ### **Key Hardware Decisions**
-- **Sensor Selection:** Chose **Sensor A1**—despite a slightly higher raw count standard deviation, its ~3x steeper sensitivity slope (~100 counts/mm) yielded the lowest noise-equivalent position error (~0.05 mm).
-- **Magnet Sizing:** Tested larger disk magnets and found they saturated the sensor up to ~5 mm and risked magnetic binding between neighboring keys. Selected a **3.15 mm diameter, 1/10" thick** disk magnet to maximize counts/mm while maintaining safe inter-key spacing.
+- **Sensor Selection:** Chose **Sensor A1**; despite a slightly higher raw count standard deviation, its ~3x steeper sensitivity slope (~100 counts/mm) yielded the lowest noise-equivalent position error (~0.05 mm).
+- **Magnet Sizing:** Tested larger disk magnets and found they saturated the sensor up to ~5 mm and risked magnetic binding between neighboring keys. Selected a **1/8" diameter, 1/10" thick** disk magnet to maximize counts/mm while maintaining safe inter-key spacing.
 
 ---
 
