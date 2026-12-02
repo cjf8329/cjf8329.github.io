@@ -157,10 +157,10 @@ Without this, the UI jittered heavily.
 
 ## Results
 
-- Fingerprinting significantly outperformed trilateration and centroid  
+- Eliminated severe UI position jitter present in raw trilateration by cascading 1D per-beacon RSSI Kalman filters with a 2D state filter 
 - Stable real-time positioning achieved indoors  
-- Fully offline system (no server required)  
-- Reliable under noisy RF conditions  
+- Fully offline system (no network connection required)  
+- Enabled runtime beacon tuning (TX power, advertising interval, beacon ID) over a custom BLE GATT service without reflashing firmware
 
 ---
 
