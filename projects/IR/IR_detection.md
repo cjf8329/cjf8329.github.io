@@ -33,8 +33,6 @@ Built and tested on a Raspberry Pi with I²C-connected thermal camera.
   - Python 3  
   - 'adafruit_mlx90640', 'numpy', 'pandas', 'gspread', Google API client libraries
 
-Project completed for an **intro engineering class** (two-person team; I designed and implemented the electronics and firmware).
-
 ---
 
 ## How It Works
