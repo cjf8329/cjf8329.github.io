@@ -85,7 +85,7 @@ Written directly against CMSIS device headers without heavy HAL overhead to main
 
 <p align="center">
   <img alt="Oscilloscope MCO Clock Verification" src="media/clock_speed_check.png" width="48%" />
-  <img alt="Oscilloscope Full Matrix Scan Rate Measurement" src="media/full_scan_rate.jpg" width="48%" /><br>
+  <img alt="Oscilloscope Full Matrix Scan Rate Measurement" src="media/full_scan_rate.png" width="48%" /><br>
   <em>Oscilloscope verification of STM32G4 clock tree via MCO (left) and full multiplexer matrix scan cycle timing (right).</em>
 </p>
 
